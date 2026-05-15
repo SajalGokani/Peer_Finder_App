@@ -5,6 +5,7 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text>Hello! This is the Peer Finder App</Text>
+      <Text>This is a test for assignment 1</Text>
       <StatusBar style="auto" />
     </View>
   );
